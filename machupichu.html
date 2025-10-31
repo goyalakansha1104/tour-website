@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machu Picchu – The Lost City of the Incas | GlobeTrek</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to your existing style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* machupichu Page Specific Styles */
+        .machupichu-page {
+            background: #f8f9fa;
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        .back-link {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .back-link a {
+            color: #ff5722;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .back-link a:hover { text-decoration: underline; }
+
+        .hero-machupichu {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('machupichu2.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 3rem;
+        }
+        .hero-machupichu h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero-machupichu p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .section-machupichu {
+             padding: 3rem 0; }
+        .section-title {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: ''; width: 60px; height: 4px; background: #ff5722;
+            display: block; margin: 0.5rem 0 0; border-radius: 2px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border: none;
+        }
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .highlight-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .highlight-card i {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1rem;
+        }
+        .highlight-card h4 { margin: 0.5rem 0; font-size: 1.2rem; }
+
+        .booking-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            margin-top: 3rem;
+        }
+        .booking-form h3 {
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #ff5722;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 15px rgba(255,87,34,0.3);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+        .back-to-top:hover {
+            background: #e64a19;
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .hero-machupichu h1 { font-size: 2.5rem; }
+            .hero-machupichu p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body class="machupichu-page">
+
+<!-- Back to Home -->
+<div class="back-link">
+    <a href="index.html#destinations"><i class="fas fa-arrow-left"></i> Back to Destinations</a>
+</div>
+
+<!-- Hero -->
+<section class="hero-machupichu">
+    <div class="hero-content">
+        <h1>Machu Picchu – The Lost City of the Incas</h1>
+        <p>Discover the ancient wonder of the Incan Empire, perched high in the Andes Mountains of Peru, where history and natural beauty meet.</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <!-- About Machu Picchu -->
+    <section class="section-machupichu">
+        <h2 class="section-title">Welcome to Machu Picchu</h2>
+        <p>
+            Machu Picchu is a stunning Incan citadel set high in the Andes Mountains of Peru, known for its archaeological significance and breathtaking views. It's a place of mystery and beauty, where every stone tells a story.
+        </p>
+        <p>
+            Explore historic sites like <strong>Inti Punku</strong> (the Sun Gate) and <strong>Temple of the Sun</strong>, hike the Inca Trail, and indulge in local delicacies such as ceviche and the famous Peruvian corn. Don't miss the chance to witness the iconic sunrise over the ruins.
+        </p>
+        <ul>
+            <li><strong>Best time to visit:</strong> April–October for pleasant weather and fewer crowds.</li>
+            <li><strong>Top experiences:</strong> Explore the ancient ruins of <em>Machu Picchu</em>, hike the Inca Trail, and enjoy local delicacies like ceviche.</li>
+            <li><strong>Getting around:</strong> Use the local train service to reach Aguas Calientes, or hire a guide for a more immersive experience.</li>
+        </ul>
+        <p>
+            Whether you seek adventure, history, or breathtaking views, Machu Picchu offers a magical experience for every traveler.
+        </p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="section-machupichu">
+        <h2 class="section-title">Explore Machu Picchu, Peru in Pictures</h2>
+        <div class="gallery">
+            <img src="machupichusunset.jpg" alt="Stunning sunset over the ruins of Machu Picchu.">
+            <img src="machupichuincatrail.jpg" alt="Hiking the Inca Trail with breathtaking views.">
+            <img src="machupichuarchitecture.jpg" alt="Intricate Incan architecture showcasing expertly crafted stonework at Machu Picchu, surrounded by lush green mountains under a clear blue sky.">
+            <img src="marchupichuwine.jpg" alt="Machu Picchu wine tasting with beautiful vineyard views.">
+            <img src="machupichuruins.jpg" alt="Ancient ruins of Machu Picchu.">
+            <img src="machupichunight.jpg" alt="Night view of Machu Picchu with illuminated ruins.">
+            <img src="machupichucultural.jpg" alt="Rich cultural heritage of Machu Picchu and the Incan civilization.">
+            <img src="machupichuscenery.jpg" alt="Breathtaking scenery of Machu Picchu's cliffs and surrounding mountains.">
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section-machupichu">
+        <h2 class="section-title"> Watch Machu Picchu, Peru Famous Places </h2>
+        <div class="video-container">
+            <iframe 
+                src="machupichu video.mp4" 
+                title="Watch Machu Picchu, Peru Famous Places Video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen> 
+            </iframe>
+        </div>
+        <p style="text-align:center; font-style:italic; margin-top:1rem;">
+            Experience the vibrant culture and stunning landscapes of Machu Picchu, Peru in this captivating video.
+        </p>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section-machupichu">
+        <h2 class="section-title">Why Visit Machu Picchu</h2>
+        <div class="highlights">
+            <div class="highlight-card">
+                <i class="fas fa-pray"></i>
+                <h4>Breathtaking Views</h4>
+                <p>Experience stunning sunsets and panoramic views of the Andes Mountains surrounding Machu Picchu.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-utensils"></i>
+                <h4>Local Cuisine</h4>
+                <p>Savor traditional Peruvian dishes and world-famous local delicacies.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-hiking"></i>
+                <h4>Inca Trail</h4>
+                <p>Embark on the iconic Inca Trail, a breathtaking hike leading to the ancient citadel.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-history"></i>
+                <h4>Rich History</h4>
+                <p>Explore the ancient ruins and fascinating history of the Incan Empire.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Time & Itinerary -->
+    <section class="section-machupichu">
+        <h2 class="section-title">Best Time to Visit</h2>
+        <p><strong>April to October</strong> – Ideal weather for exploring the ruins and hiking the Inca Trail.</p>
+        <p><strong>December to March</strong> – Rainy season, fewer tourists, but expect wet conditions.</p>
+        <p><strong>Sample 7-Day Itinerary:</strong></p>
+        <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+            <li><strong>Day 1:</strong> Arrival in Cusco – Acclimatization and explore the city.</li>
+            <li><strong>Day 2:</strong> Sacred Valley – Visit Pisac and Ollantaytambo.</li>
+            <li><strong>Day 3:</strong> Inca Trail – Begin the trek to Machu Picchu.</li>
+            <li><strong>Day 4:</strong> Machu Picchu – Explore the ancient citadel.</li>
+            <li><strong>Day 5:</strong> Huayna Picchu – Hike to the peak for stunning views.</li>
+            <li><strong>Day 6:</strong> Aguas Calientes – Relax in hot springs and visit local markets.</li>
+            <li><strong>Day 7:</strong> Return to Cusco – Farewell dinner and explore more of the city.</li>
+        </ul>
+        </ul>
+    </section>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section-machupichu">
+        <div class="booking-form">
+            <h3>Book Your Machu Picchu Adventure</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required><br>
+                <input type="email" placeholder="Email" required><br>
+                <input type="tel" placeholder="Phone" required><br>
+                <input type="date" placeholder="Travel Date" required><br>
+                <select required>
+                    <option value="">Number of Travelers</option><br>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4+</option>
+                </select>
+                <select required>
+                    <option value="">Package Type</option><br>
+                    <option>Relax & Recharge (Beach Focus)</option>
+                    <option>Culture & Temples</option>
+                    <option>Adventure & Trekking</option>
+                    <option>Luxury Villa Escape</option>
+                </select>
+                <button type="submit" class="btn-primary">Book Now – From $1,299</button><br>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<!-- Back to Top -->
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>

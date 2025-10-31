@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tokyo – The Vibrant Metropolis | GlobeTrek</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to your existing style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* tokyo Page Specific Styles */
+        .tokyo-page {
+            background: #f8f9fa;
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        .back-link {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .back-link a {
+            color: #ff5722;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .back-link a:hover { text-decoration: underline; }
+
+        .hero-tokyo {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('tokyo2.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 3rem;
+        }
+        .hero-tokyo h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero-tokyo p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .section-tokyo {
+             padding: 3rem 0; }
+        .section-title {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: ''; width: 60px; height: 4px; background: #ff5722;
+            display: block; margin: 0.5rem 0 0; border-radius: 2px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border: none;
+        }
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .highlight-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .highlight-card i {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1rem;
+        }
+        .highlight-card h4 { margin: 0.5rem 0; font-size: 1.2rem; }
+
+        .booking-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            margin-top: 3rem;
+        }
+        .booking-form h3 {
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #ff5722;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 15px rgba(255,87,34,0.3);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+        .back-to-top:hover {
+            background: #e64a19;
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .hero-tokyo h1 { font-size: 2.5rem; }
+            .hero-tokyo p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body class="tokyo-page">
+
+<!-- Back to Home -->
+<div class="back-link">
+    <a href="index.html#destinations"><i class="fas fa-arrow-left"></i> Back to Destinations</a>
+</div>
+
+<!-- Hero -->
+<section class="hero-tokyo">
+    <div class="hero-content">
+        <h1>Tokyo – The Vibrant Metropolis</h1>
+        <p>Experience the perfect blend of tradition and innovation in Japan's dazzling capital city, where ancient temples meet futuristic technology.</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <!-- About tokyo-->
+    <section class="section-tokyo">
+        <h2 class="section-title">Welcome to Tokyo</h2>
+        <p>
+            Tokyo is a sprawling, high-energy metropolis where centuries-old temples sit alongside skyscrapers and neon nightlife. It's a city of contrasts — serene gardens and shrines, bustling shopping districts, world-class museums, and a culinary scene unrivaled anywhere.
+        </p>
+        <p>
+            Explore historic sites like <strong>Senso-ji</strong> and <strong>Meiji Shrine</strong>, cross the famous <strong>Shibuya Crossing</strong>, and wander the tech and anime hubs of <strong>Akihabara</strong>. Sample Michelin-starred sushi, late-night ramen, and cozy izakaya food in every neighborhood.
+        </p>
+        <ul>
+            <li><strong>Best time to visit:</strong> March–April for cherry blossoms, October–November for pleasant autumn weather.</li>
+            <li><strong>Top experiences:</strong> Tsukiji/Ometi fish market, Tokyo Skytree or Tokyo Tower views, teamLab Borderless digital art, and a night out in Shinjuku.</li>
+            <li><strong>Getting around:</strong> Fast, punctual trains and subways make day trips to <em>Hakone</em>, <em>Nikko</em>, or <em>Mount Fuji</em> easy.</li>
+        </ul>
+        <p>
+            Whether you seek tradition, cutting-edge design, or unforgettable food, Tokyo offers endless discoveries for curious travelers.
+        </p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="section-tokyo">
+        <h2 class="section-title">Explore tokyo,Japan in Pictures</h2>
+        <div class="gallery">
+            <img src="tokyoshibuya.jpg" alt="Bustling Shibuya Crossing filled with people and neon signage.">
+            <img src="tokyosensoji.jpg" alt="The historic Senso-ji temple and its iconic red gate in Asakusa.">
+            <img src="tokyotower.jpg" alt="Tokyo Tower illuminated against the night sky.">
+            <img src="tokyocherryblossom.jpg" alt="Cherry blossoms in full bloom along a peaceful park pathway.">
+            <img src="tokyotsukiji.jpg" alt="Fresh seafood and market stalls at Tsukiji (or outer market) scene.">
+            <img src="tokyoakihabara.jpg" alt="Colorful storefronts and anime culture in Akihabara.">
+            <img src="tokyoshinjuku.jpg" alt="Shinjuku nightlife with bright neon signs and busy streets.">
+            <img src="tokyoskyline.jpg" alt="Modern Tokyo skyline with skyscrapers and the Sumida River at dusk.">
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section-swiss-alps">
+        <h2 class="section-title">Watch tokyo,Japan Alive</h2>
+        <div class="video-container">
+            <iframe 
+                src="tokyo.video.mp4" 
+                title="Watch tokyo,Japan famous place Video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen> 
+            </iframe>
+        </div>
+        <p style="text-align:center; font-style:italic; margin-top:1rem;">
+            Experience the vibrant culture and stunning landscapes of Tokyo, Japan in this captivating video.
+        </p>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section-tokyo">
+        <h2 class="section-title">Why Visit Tokyo?</h2>
+        <div class="highlights">
+            <div class="highlight-card">
+                <i class="fas fa-pray"></i>
+                <h4>Spectacular Views</h4>
+                <p>Witness iconic landmarks like Tokyo Tower and enjoy panoramic vistas from observation decks.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-utensils"></i>
+                <h4>Food Paradise</h4>
+                <p>Experience world-class cuisine from Michelin-starred restaurants to street food.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-torii-gate"></i>
+                <h4>Cultural Heritage</h4>
+                <p>Visit ancient temples, shrines and experience traditional Japanese customs.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-robot"></i>
+                <h4>Modern Technology</h4>
+                <p>Explore cutting-edge gadgets, robotics, and futuristic entertainment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Time & Itinerary -->
+    <section class="section-tokyo"></section>
+        <h2 class="section-title">Best Time to Visit</h2>
+        <p><strong>March to April</strong> – Cherry blossom season (Sakura) with mild temperatures and beautiful scenery.</p>
+        <p><strong>October to November</strong> – Autumn colors, pleasant weather, and cultural festivals.</p>
+        <p><strong>Sample 7-Day Itinerary:</strong></p>
+        <ul style="margin: 1rem 0; padding-left: 1.5rem;"></ul>
+            <li><strong>Day 1:</strong> Shibuya & Harajuku – Shopping, Meiji Shrine, and youth culture.</li>
+            <li><strong>Day 2:</strong> Asakusa & Ueno – Senso-ji Temple, traditional markets, museums.</li>
+            <li><strong>Day 3:</strong> Tsukiji & Ginza – Fish market, sushi breakfast, luxury shopping.</li>
+            <li><strong>Day 4:</strong> Shinjuku & Akihabara – City views, electronics, anime culture.</li>
+            <li><strong>Day 5:</strong> Day trip to Kamakura – Ancient temples, Giant Buddha, seaside.</li>
+            <li><strong>Day 6:</strong> Tokyo DisneySea or TeamLab – Theme park or digital art museum.</li>
+            <li><strong>Day 7:</strong> Roppongi & Tokyo Tower – Modern art, city views, farewell dinner.</li>
+        </ul>
+    </section>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section-tokyo">
+        <div class="booking-form">
+            <h3>Book Your Tokyo Adventure</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required><br>
+                <input type="email" placeholder="Email" required><br>
+                <input type="tel" placeholder="Phone" required><br>
+                <input type="date" placeholder="Travel Date" required><br>
+                <select required>
+                    <option value="">Number of Travelers</option><br>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4+</option>
+                </select>
+                <select required>
+                    <option value="">Package Type</option><br>
+                    <option>Relax & Recharge (Beach Focus)</option>
+                    <option>Culture & Temples</option>
+                    <option>Adventure & Trekking</option>
+                    <option>Luxury Villa Escape</option>
+                </select>
+                <button type="submit" class="btn-primary">Book Now – From $1,299</button><br>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<!-- Back to Top -->
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>

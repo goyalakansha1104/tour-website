@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>swiss-alps – The Majestic Peaks | GlobeTrek</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to your existing style.css -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* swiss alps Page Specific Styles */
+        .swiss-alps-page {
+            background: #f8f9fa;
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        .back-link {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .back-link a {
+            color: #ff5722;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .back-link a:hover { text-decoration: underline; }
+
+        .hero-swiss-alps {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('swissalps2.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 3rem;
+        }
+        .hero-swiss-alps h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero-swiss-alps p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .section-swiss-alps {
+             padding: 3rem 0; }
+        .section-title {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: ''; width: 60px; height: 4px; background: #ff5722;
+            display: block; margin: 0.5rem 0 0; border-radius: 2px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border: none;
+        }
+
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .highlight-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .highlight-card i {
+            font-size: 2.2rem;
+            color: #ff5722;
+            margin-bottom: 1rem;
+        }
+        .highlight-card h4 { margin: 0.5rem 0; font-size: 1.2rem; }
+
+        .booking-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            margin-top: 3rem;
+        }
+        .booking-form h3 {
+            color: #ff5722;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #ff5722;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 15px rgba(255,87,34,0.3);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+        .back-to-top:hover {
+            background: #e64a19;
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .hero-swiss-alps h1 { font-size: 2.5rem; }
+            .hero-swiss-alps p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body class="swiss-alps-page">
+
+<!-- Back to Home -->
+<div class="back-link">
+    <a href="index.html#destinations"><i class="fas fa-arrow-left"></i> Back to Destinations</a>
+</div>
+
+<!-- Hero -->
+<section class="hero-swiss-alps">
+    <div class="hero-content">
+        <h1>Swiss Alps – Majestic Peaks Await</h1>
+        <p>Experience breathtaking landscapes, charming villages, and thrilling adventures in the heart of the Swiss Alps.</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <!-- About swiss-alps -->
+    <section class="section-swiss-alps">
+        <h2 class="section-title">Welcome to heaven</h2>
+        <p>
+            The Swiss Alps are a majestic mountain range that defines Switzerland's landscape and culture. With towering peaks reaching heights of over <strong>4,000 meters</strong>, these mountains offer some of Europe's most breathtaking views and world-class skiing destinations.
+        </p>
+        <p>
+            From the iconic <strong>Matterhorn</strong> to the pristine lakes and charming alpine villages, the Swiss Alps combine natural beauty with Swiss precision and hospitality. Experience world-famous ski resorts, scenic train journeys, and delicious Swiss cuisine including fondue and chocolate.
+        </p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="section-swiss-alps">
+        <h2 class="section-title">Explore swiss-alps in Pictures</h2>
+        <div class="gallery">
+            <img src="swissapls3.jpg" alt="Towering peaks of the Swiss landscape conveys tranquility and adventure.">
+            <img src="swissalpsvilage.jpg" alt="An alpine village nestled in a valley, surrounded by snow-capped mountains. ">
+            <img src="swissalpsskiini.jpg" alt="Skiers navigate the slopes of a Swiss ski resort, with breathtaking mountain views in the background. ">
+            <img src="swissalpslake.jpg" alt="A crystal-clear lake mirrors the surrounding mountains, with lush greenery along the shore. ">
+            <img src="swisshiking.jpg" alt="Hikers trek along a scenic trail in the Swiss Alps, surrounded by wildflowers and panoramic views. ">
+            <img src="swissfoundu.jpg" alt="A traditional Swiss fondue pot filled with melted cheese.">
+            <img src="swisstrain.jpg" alt="A scenic train winds through the Swiss Alps, offering breathtaking views of the mountains and valleys. ">
+            <img src="swisschocolate.jpg" alt="Assorted Swiss chocolates displayed in an elegant box. ">
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section-swiss-alps">
+        <h2 class="section-title">Watch swiss-alps Alive</h2>
+        <div class="video-container">
+            <iframe 
+                src="swiss-alps video.mp4" 
+                title="swiss-alps famous place Video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen> 
+            </iframe>
+        </div>
+        <p style="text-align:center; font-style:italic; margin-top:1rem;">
+            Experience the breathtaking beauty and thrilling adventures of the Swiss Alps in this captivating video.
+        </p>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section-swiss-alps">
+        <h2 class="section-title">Why Visit swiss-Alps?</h2>
+        <div class="highlights">
+            <div class="highlight-card">
+                <i class="fas fa-pray"></i>
+                <h4>Spectacular Views</h4>
+                <p>Witness iconic peaks like the Matterhorn and enjoy panoramic vistas from mountain summits.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-skiing"></i>
+                <h4>Winter Sports</h4>
+                <p>World-class skiing, snowboarding, and winter activities in premium resorts.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-cheese"></i>
+                <h4>Swiss Cuisine</h4>
+                <p>Indulge in authentic fondue, raclette, and famous Swiss chocolates.</p>
+            </div>
+            <div class="highlight-card">
+                <i class="fas fa-train"></i>
+                <h4>Scenic Railways</h4>
+                <p>Experience the Glacier Express and other panoramic train journeys through the Alps.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Time & Itinerary -->
+    <section class="section-swiss-alps"></section>
+        <h2 class="section-title">Best Time to Visit</h2>
+        <p><strong>June to September</strong> – Warm, clear weather ideal for hiking, scenic trains, and alpine lakes.</p>
+        <p><strong>December to March</strong> – Peak winter season for skiing, snowboarding, and festive mountain towns.</p>
+        <p><strong>Sample 7-Day Itinerary:</strong></p>
+        <ul style="margin: 1rem 0; padding-left: 1.5rem;"></ul>
+            <li><strong>Day 1:</strong> Zurich & Lucerne – Arrive, stroll the Old Town and Lake Lucerne.</li>
+            <li><strong>Day 2:</strong> Interlaken & Lauterbrunnen – Waterfalls, valley views, optional paragliding.</li>
+            <li><strong>Day 3:</strong> Jungfraujoch or Schilthorn – Alpine summit experiences and glacier panoramas.</li>
+            <li><strong>Day 4:</strong> Zermatt & Matterhorn – Explore the car-free village and ride the Gornergrat Railway.</li>
+            <li><strong>Day 5:</strong> Glacier Express to St. Moritz – Scenic train journey through dramatic alpine landscapes.</li>
+            <li><strong>Day 6:</strong> Montreux & Lake Geneva – Visit Château de Chillon and enjoy the lakeside promenade.</li>
+            <li><strong>Day 7:</strong> Relax in a mountain village – Local cuisine (fondue/raclette), markets, depart.</li>
+        </ul>
+    </section>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section-swiss-alps">
+        <div class="booking-form">
+            <h3>Book Your swiss-alps Adventure</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required><br>
+                <input type="email" placeholder="Email" required><br>
+                <input type="tel" placeholder="Phone" required><br>
+                <input type="date" placeholder="Travel Date" required><br>
+                <select required>
+                    <option value="">Number of Travelers</option><br>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4+</option>
+                </select>
+                <select required>
+                    <option value="">Package Type</option><br>
+                    <option>Relax & Recharge (Beach Focus)</option>
+                    <option>Culture & Temples</option>
+                    <option>Adventure & Trekking</option>
+                    <option>Luxury Villa Escape</option>
+                </select>
+                <button type="submit" class="btn-primary">Book Now – From $1,299</button><br>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<!-- Back to Top -->
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>
